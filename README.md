@@ -61,14 +61,21 @@ Platform that digitizes and evaluates handwritten exam answer sheets using OCR a
 
 ## 🎓 Education
 
-- **PG Diploma in Big Data Analytics (PGCP-DBDA)** – CDAC, Noida (2026)
-- **M.Sc. Mathematics** – Veer Bahadur Singh Purvanchal University (2021)
+| Qualification | Institute | Year |
+|---|---|---|
+| **PG Diploma in Big Data Analytics (PGCP-DBDA)** | CDAC, Noida | 2026 |
+| **M.Sc. in Mathematics** | Veer Bahadur Singh Purvanchal University | 2021 |
+| **Advanced Diploma in Computer Applications (ADCA)** | Raj Global Technical Institute | 2020 |
 
 ---
 
 ## 📫 Let's Connect
 
-Hiring for a Data Analyst or Data Engineer role? I'd love to talk: [LinkedIn](https://www.linkedin.com/in/jaypal-prajapati) · [jaypalprajapati532@gmail.com](mailto:jaypalprajapati532@gmail.com)
+Hiring for a Data Analyst or Data Engineer role? I'd love to talk.
+
+📞 [+91 8934885558](tel:+918934885558) 
+·✉️ [jaypalprajapati532@gmail.com](mailto:jaypalprajapati532@gmail.com) 
+· 💼 [LinkedIn](https://www.linkedin.com/in/jaypal-prajapati)
 
 
 
