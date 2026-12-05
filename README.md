@@ -68,6 +68,14 @@ Platform that digitizes and evaluates handwritten exam answer sheets using OCR a
 | **Advanced Diploma in Computer Applications (ADCA)** | Raj Global Technical Institute | 2020 |
 
 ---
+## 💼 Experience
+
+**Mathematics Educator & Academic Preparation** · 2021 – 2026
+- Taught advanced mathematics and statistics, simplifying abstract concepts into clear explanations.
+- Built strong quantitative and statistical foundations, then moved into data analytics in 2026 through CDAC (PGCP-DBDA).
+
+
+---
 
 ## 📫 Let's Connect
 
